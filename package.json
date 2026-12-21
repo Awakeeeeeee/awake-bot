@@ -1,0 +1,14 @@
+
+{
+  "name": "awake-bot",
+  "version": "1.0.0",
+  "description": "awake Discord verification bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.24.2",
+    "dotenv": "^16.4.7"
+  }
+}
